@@ -68,7 +68,7 @@ class FtueAuthUseCaseFragment :
                 useCase = FtueUseCase.TEAMS,
                 label = CommonStrings.ftue_auth_use_case_option_two,
                 icon = R.drawable.ic_use_case_teams,
-                tint = im.vector.lib.ui.styles.R.color.palette_element_green
+                tint = im.vector.lib.ui.styles.R.color.palette_tecon_blue
         )
         views.useCaseOptionThree.renderUseCase(
                 useCase = FtueUseCase.COMMUNITIES,

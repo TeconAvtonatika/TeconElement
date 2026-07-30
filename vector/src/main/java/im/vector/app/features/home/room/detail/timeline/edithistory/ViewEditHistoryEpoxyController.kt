@@ -115,7 +115,7 @@ class ViewEditHistoryEpoxyController @Inject constructor(
                                 diff_match_patch.Operation.INSERT -> {
                                     span {
                                         text = it.text
-                                        textColor = colorProvider.getColor(im.vector.lib.ui.styles.R.color.palette_element_green)
+                                        textColor = colorProvider.getColor(im.vector.lib.ui.styles.R.color.palette_tecon_blue)
                                     }
                                 }
                                 else -> {
